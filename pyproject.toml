@@ -1,0 +1,17 @@
+[build-system]
+requires = ["setuptools>=61"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "import-traps"
+version = "0.1.0"
+description = "Scan Python for import mistakes: star imports, sys.path surgery, silent ImportError fallbacks, stdlib shadowing, import-time side effects"
+readme = "README.md"
+requires-python = ">=3.9"
+license = { text = "MIT" }
+
+[project.scripts]
+import-traps = "import_traps.cli:main"
+
+[tool.setuptools]
+packages = ["import_traps"]
